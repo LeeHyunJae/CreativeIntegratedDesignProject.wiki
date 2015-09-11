@@ -1,14 +1,14 @@
 표현 항목
-1. 수면시간 및 quality 측정  bar chart로 표현
-2. 심박동 수  심장그림 animation + 꺾은선 chart로 표현
-3. 혈압  꺾은선 chart로 표현
+1. 수면시간 및 quality 측정 -> bar chart로 표현
+2. 심박동 수 -> 심장그림 animation + 꺾은선 chart로 표현
+3. 혈압 -> 꺾은선 chart로 표현
 
 구현 항목
-1. Web Chart Library  JavaScript, Canvas, CSS3 등
-2. Front-End  bootstrap, HTML 등
-3. Back-End  node.js
-4. DB  mysql
-5. IoT 관련  mosquitto, paho client
+1. Web Chart Library -> JavaScript, Canvas, CSS3 등
+2. Front-End -> bootstrap, HTML 등
+3. Back-End -> node.js
+4. DB -> mysql
+5. IoT 관련 -> mosquitto, paho client
 
 설명
 웹차트를 만듦. 하지만 일반적인 차트가 아니라 데이터를 시각화해서 사람들이 한 눈에 데이터를 파악할 수 있게 하는 것이 목적. 이 차트를 이미 존재하는 데이터로 만드는 것이 아니라 실시간으로 데이터를 받으며 만듦으로써 IoT를 접목. IoT의 주제는 스마트케어로 개인의 상태나 생활패턴을 실시간으로 파악하여 데이터를 제공하고 피드백을 주는 것이 목적. 즉 IoT를 이용한 스마트케어 웹차트 라이브러리를 구현.
