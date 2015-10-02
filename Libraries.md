@@ -24,3 +24,17 @@
 ### Characteristics
 # 아직 안 봄
 
+***
+
+# trandyChart
+
+### URL
+* https://github.com/nickux/trendyChart
+
+### Files
+* trendyChart.js (87 lines)
+* trendyChart.min.js (8 lines)
+
+### Characteristics
+
+* 아주 짧다.
