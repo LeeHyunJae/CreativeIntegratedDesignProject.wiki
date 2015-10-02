@@ -22,11 +22,11 @@
 * zins.js (52 lines)
 
 ### Characteristics
-# 아직 안 봄
+* 아직 안 봄
 
 ***
 
-# trandyChart
+# trendyChart
 
 ### URL
 * https://github.com/nickux/trendyChart
