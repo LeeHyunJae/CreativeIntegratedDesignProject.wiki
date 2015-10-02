@@ -18,7 +18,6 @@
 * https://github.com/konne88/WebCharts
 
 ### Files
-* canvas.html (225 lines)
 * chart.js (705 lines)
 * zins.js (52 lines)
 
