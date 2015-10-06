@@ -9,7 +9,7 @@ https://github.com/LeeHyunJae/CreativeIntegratedDesignProject/wiki/Libraries 에
 library분석 및 구조적인 틀은 10월 10일까지 정하기로 하였다.
 redmine 작성 내용은 아래와 같다.
 
-h1. Stakeholder Requirements
+#  Stakeholder Requirements
 
 
 p>. SK planet Interactive WEB Chart Library
